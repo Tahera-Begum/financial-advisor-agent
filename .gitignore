@@ -1,0 +1,5 @@
+.env
+api_keys.sh
+__pycache__/
+*.py[cod]
+.venv/
